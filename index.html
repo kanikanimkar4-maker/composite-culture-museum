@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="An interactive digital museum exploring the development and impact of India's composite culture.">
+<title>Composite Culture | A Digital Museum</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div>
+<header class="topbar"><div class="brand">THE CULTURE ARCHIVE <span>· INDIA</span></div><div class="topnote">A DIGITAL MUSEUM</div></header>
+<main id="app">
+<section id="welcome" class="screen welcome active">
+  <div class="welcome-mark">CC</div>
+  <p class="eyebrow">AN EXPLORATION OF SHARED HERITAGE</p>
+  <h1>The Development<br><i>&amp; Impact of</i><br>Composite Culture</h1>
+  <p class="intro">A journey through the encounters, ideas and traditions that shaped India's shared cultural heritage.</p>
+  <button class="primary" onclick="showScreen('menu')">Enter Museum <span>↗</span></button>
+  <div class="welcome-foot"><span>HISTORY · ART · PEOPLE</span><span>EST. THROUGH EXCHANGE</span></div>
+</section>
+<section id="menu" class="screen menu">
+  <div class="menu-head"><p class="eyebrow">WELCOME, EXPLORER</p><h2>Explore the<br><i>collection.</i></h2><p>Select a gallery to begin your journey.</p></div>
+  <div class="gallery-grid">
+    <button class="gallery-card" onclick="openSection('A')"><span class="number">01</span><span class="card-kicker">THE BEGINNINGS</span><strong>Introduction &amp;<br>Historical Background</strong><span class="card-arrow">↗</span></button>
+    <button class="gallery-card" onclick="openSection('B')"><span class="number">02</span><span class="card-kicker">PEOPLE &amp; IDEAS</span><strong>Historical Developments,<br>Contributions &amp; Analysis</strong><span class="card-arrow">↗</span></button>
+    <button class="gallery-card" onclick="openSection('C')"><span class="number">03</span><span class="card-kicker">THE MEETING OF CULTURES</span><strong>Development of<br>Composite Culture</strong><span class="card-arrow">↗</span></button>
+    <button class="gallery-card" onclick="openSection('D')"><span class="number">04</span><span class="card-kicker">A LIVING LEGACY</span><strong>Impact &amp; Significance<br>of Composite Culture</strong><span class="card-arrow">↗</span></button>
+  </div>
+  <footer class="menu-foot">FOUR GALLERIES · ONE SHARED HERITAGE</footer>
+</section>
+<section id="content" class="screen content">
+  <nav class="content-nav"><button class="text-button" onclick="showScreen('menu')">← Main Menu</button><span id="section-index">GALLERY 01</span></nav>
+  <div class="content-layout">
+    <aside class="side"><p class="eyebrow">IN THIS GALLERY</p><div id="subnav"></div></aside>
+    <article class="article">
+      <p class="eyebrow" id="section-kicker"></p><h2 id="section-title"></h2><p class="article-lead" id="section-intro"></p>
+      <div id="article-body"></div>
+    </article>
+  </div>
+</section>
+</main>
+<footer class="site-footer"><span>THE CULTURE ARCHIVE</span><span>AN EDUCATIONAL PROJECT</span></footer>
+<script src="script.js"></script>
+</body></html>
